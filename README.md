@@ -1,4 +1,4 @@
-# Multi-Head Attention Forward Pass From Scratch (NumPy)
+# Multi-Head Attention Forward Pass From Scratch using NumPy
 
 A from-scratch forward pass of multi-head attention using only NumPy: linear projections with bias, head split, scaled dot-product attention, padding and causal masks, dropout on attention weights, head concatenation, and output projection. The function returns both the output and the attention weights.
 
